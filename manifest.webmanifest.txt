@@ -1,0 +1,8 @@
+{
+"name": "Library 3D Demo",
+"short_name": "Library3D",
+"start_url": "./index.html",
+"display": "standalone",
+"background_color": "#111111",
+"theme_color": "#111111"
+}
